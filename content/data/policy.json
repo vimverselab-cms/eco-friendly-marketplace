@@ -1,0 +1,281 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Shobuj Khata",
+  "link2": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Refill",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Eco-score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Policies",
+  "text4": "How orders, refills, returns and scores work, in plain words.",
+  "text5": "Privacy",
+  "text6": "Terms of service",
+  "text7": "Delivery and charges",
+  "text8": "Refill and bottle return",
+  "text9": "Returns and refunds",
+  "text10": "Eco-score method",
+  "text11": "Privacy",
+  "text12": "The site has no server that stores your order. Your basket, draft and saved details stay in this browser. Your details reach us only when you press send in WhatsApp.",
+  "text13": "We use them to deliver your order. Ask us on WhatsApp to correct or delete them. Clear the saved details by unticking the box at checkout.",
+  "text14": "Terms of service",
+  "text15": "An order is a request until the shop confirms it. Prices are indicative and stock is not reserved by this website.",
+  "text16": "Impact figures are estimates and no saving is guaranteed.",
+  "text17": "Delivery and charges",
+  "text18": "The delivery charge and the free delivery limit are shown at checkout. The shop confirms the final charge and the day.",
+  "text19": "Inside Dhaka: usually on the day you choose.",
+  "text20": "Outside Dhaka: by courier, usually 2 to 4 days.",
+  "text21": "Refill and bottle return",
+  "text22": "We take back clean, uncracked glass bottles with the cap on. We can refuse a bottle that is damaged or held something other than our products.",
+  "text23": "Credit is an estimate until the shop has checked the bottles. It comes off an order and is not paid in cash. A bottle deposit is returned when the bottle comes back in good condition.",
+  "text24": "Returns and refunds",
+  "text25": "Return unused goods within 7 days for a refund or exchange. For hygiene, we cannot take back opened liquids, soap, pads or toothbrushes unless they are faulty.",
+  "text26": "Tell us within 24 hours if something arrives broken, and send a photo.",
+  "text27": "Eco-score method",
+  "text28": "The eco-score is this shop's own estimate. It is not a third-party certificate and no outside body has checked it.",
+  "text29": "How it is worked out",
+  "text30": "Each product has five rows: material, packaging, refill and reuse, transport and end of life. Each row has a weight, and the weights add up to 100. We mark every row from 0 to 100 and multiply it by the weight. The points add up to the score.",
+  "text31": "75 to 100: strong",
+  "text32": "55 to 74: fair",
+  "text33": "0 to 54: weak",
+  "text34": "Impact figures",
+  "text35": "Plastic and CO₂e figures compare one unit with the usual plastic version. They are rounded estimates, not measurements.",
+  "text36": "Return empties, pay less for the next refill.",
+  "link8": {
+    "text": "Return bottles",
+    "href": "/checkout#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "A small market for refills and plastic-free goods. Every score comes with its reason.",
+  "text38": "Shop",
+  "link9": {
+    "text": "Refill liquids",
+    "href": "/?cat=refill#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Kitchen",
+    "href": "/?cat=kitchen#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Bags",
+    "href": "/?cat=bags#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Personal care",
+    "href": "/?cat=personal#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Bottles",
+    "href": "/?cat=bottles#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Compost",
+    "href": "/?cat=compost#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Stationery",
+    "href": "/?cat=stationery#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Home cleaning",
+    "href": "/?cat=cleaning#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Learn",
+  "link17": {
+    "text": "How we score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Impact calculator",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Refill guide",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Bottle return",
+    "href": "/policy#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text40": "Help",
+  "link22": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Contact",
+  "link26": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "Cash",
+  "text43": "bKash",
+  "text44": "Nagad",
+  "text45": "Refill welcome",
+  "text46": "Shobuj Khata",
+  "link27": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Refill",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Eco-score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Your basket",
+  "text48": "Not sure which size? Ask us"
+}

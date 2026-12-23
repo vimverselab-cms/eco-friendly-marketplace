@@ -1,0 +1,299 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Shobuj Khata",
+  "link2": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Refill",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Eco-score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Checkout",
+  "text4": "Nothing is charged here. The shop confirms the order on WhatsApp first.",
+  "text5": "Your basket is empty",
+  "text6": "Pick something from the market and come back here to send the order.",
+  "link8": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "You started an order before. Fill in the same details?",
+  "text8": "Use my draft",
+  "text9": "Start fresh",
+  "text10": "1. Basket",
+  "text11": "2. Refill and return",
+  "text12": "Empty bottles to return",
+  "text13": "3. Delivery",
+  "text14": "Name",
+  "text15": "Mobile number",
+  "text16": "District",
+  "text17": "Choose a district",
+  "text18": "Area",
+  "text19": "Full address",
+  "text20": "Delivery day",
+  "text21": "Time",
+  "text22": "Choose a time",
+  "text23": "Landmark (optional)",
+  "text24": "Note (optional)",
+  "text25": "4. Review and send",
+  "text26": "I understand that bottle credit is confirmed by the shop after inspection.",
+  "text27": "Save my details in this browser for next time.",
+  "text28": "Send order on WhatsApp",
+  "text29": "Nothing is charged on this site. Read the",
+  "link9": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text30": "and",
+  "link10": {
+    "text": "refund policy",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text31": "Order sheet",
+  "text32": "Send order",
+  "text33": "Return empties, pay less for the next refill.",
+  "link11": {
+    "text": "Return bottles",
+    "href": "/checkout#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text34": "A small market for refills and plastic-free goods. Every score comes with its reason.",
+  "text35": "Shop",
+  "link12": {
+    "text": "Refill liquids",
+    "href": "/?cat=refill#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Kitchen",
+    "href": "/?cat=kitchen#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Bags",
+    "href": "/?cat=bags#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Personal care",
+    "href": "/?cat=personal#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Bottles",
+    "href": "/?cat=bottles#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Compost",
+    "href": "/?cat=compost#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Stationery",
+    "href": "/?cat=stationery#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Home cleaning",
+    "href": "/?cat=cleaning#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "Learn",
+  "link20": {
+    "text": "How we score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Impact calculator",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Refill guide",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Bottle return",
+    "href": "/policy#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "Help",
+  "link25": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text38": "Contact",
+  "link29": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Cash",
+  "text40": "bKash",
+  "text41": "Nagad",
+  "text42": "Refill welcome",
+  "text43": "Shobuj Khata",
+  "link30": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Refill",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Eco-score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "Your basket",
+  "text45": "Not sure which size? Ask us"
+}

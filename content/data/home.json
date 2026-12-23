@@ -1,0 +1,377 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Shobuj Khata",
+  "link2": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Refill",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Eco-score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Everyday goods, honestly scored.",
+  "text4": "Soap, bags, bottles and refills for a Bangladeshi home. Each one has a score out of 100 and a plain reason for it.",
+  "link8": {
+    "text": "Find your eco-score",
+    "href": "#finder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Calculate my impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "A sample basket",
+  "text6": "Add it to mine",
+  "text7": "ESTIMATE,",
+  "text8": "NOT A CERTIFICATE",
+  "text9": "Refill in your own bottle",
+  "text10": "Credit for empties",
+  "text11": "Every score explained",
+  "text12": "Delivery across Bangladesh",
+  "text13": "Free delivery on bigger baskets",
+  "text14": "Refill in your own bottle",
+  "text15": "Credit for empties",
+  "text16": "Every score explained",
+  "text17": "Delivery across Bangladesh",
+  "text18": "Free delivery on bigger baskets",
+  "text19": "Score what you already buy",
+  "text20": "Answer four questions about something in your home. You get a rough score and what to look at next.",
+  "text21": "Eight shelves",
+  "text22": "Instead of this, choose this",
+  "text23": "Six small changes and what each one saves.",
+  "text24": "The market",
+  "text25": "Search",
+  "text26": "Eco-score",
+  "text27": "Any score",
+  "text28": "70 and over",
+  "text29": "50 to 69",
+  "text30": "Under 50",
+  "text31": "Sort by",
+  "text32": "Best score",
+  "text33": "Lowest price",
+  "text34": "Highest price",
+  "text35": "Newest",
+  "text36": "Clear filters",
+  "text37": "Nothing matches",
+  "text38": "Try a shorter word or a wider score range.",
+  "text39": "Clear filters",
+  "text40": "Show more",
+  "text41": "The bottle that keeps coming back",
+  "image1": {
+    "src": "https://images.pexels.com/photos/7263029/pexels-photo-7263029.jpeg?auto=compress&cs=tinysrgb&w=800&h=533&fit=crop",
+    "alt": "Refill shop with pump bottles and a how-to board",
+    "title": null,
+    "width": 800,
+    "height": 533,
+    "loading": "lazy"
+  },
+  "text42": "Order a refill",
+  "text43": "Pick a pouch, or hand us your own clean bottle when we deliver.",
+  "image2": {
+    "src": "https://images.pexels.com/photos/8217468/pexels-photo-8217468.jpeg?auto=compress&cs=tinysrgb&w=800&h=533&fit=crop",
+    "alt": "Amber pump bottle with a blank label",
+    "title": null,
+    "width": 800,
+    "height": 533,
+    "loading": "lazy"
+  },
+  "text44": "Use it up",
+  "text45": "Same bottle, same pump, no new plastic on the shelf.",
+  "image3": {
+    "src": "https://images.pexels.com/photos/7772152/pexels-photo-7772152.jpeg?auto=compress&cs=tinysrgb&w=800&h=533&fit=crop",
+    "alt": "Shopkeeper filling bottles at a refill counter",
+    "title": null,
+    "width": 800,
+    "height": 533,
+    "loading": "lazy"
+  },
+  "text46": "Send back empties",
+  "text47": "Return bottles with your next order and get credit off the total.",
+  "text48": "0",
+  "text49": "bottles returned",
+  "text50": "0",
+  "text51": "litres refilled",
+  "text52": "0",
+  "text53": "kg plastic avoided",
+  "text54": "0",
+  "text55": "kg CO₂e avoided",
+  "text56": "Since launch, as reported by this shop. Estimates, not measurements.",
+  "text57": "How an order works",
+  "text58": "Build a basket",
+  "text59": "Every line shows its score and its estimated impact.",
+  "text60": "Choose delivery and refills",
+  "text61": "Pick a day, a time and the bottles you want to return.",
+  "text62": "Send it on WhatsApp",
+  "text63": "We fill in the message. You press send.",
+  "text64": "The shop confirms",
+  "text65": "Stock, delivery charge and bottle credit are checked by a person before you pay.",
+  "text66": "Notes from customers",
+  "text67": "The jute bag has done a year of Karwan Bazar and still looks fine.",
+  "text68": "Rumana, Tejgaon. Jute bazar bag",
+  "text69": "I like that they tell you why the card set scores low. Nobody else does that.",
+  "text70": "Shafiq, Uttara. Kraft card set",
+  "text71": "Refill pouch came with my groceries day. The pump bottle is on its fourth round.",
+  "text72": "Nabila, Dhanmondi. Hand wash refill",
+  "text73": "Returned five bottles. One had a chip, so I got credit for four. Fair enough.",
+  "text74": "Tareq, Mirpur. Bottle return",
+  "text75": "The shampoo bar took a week to get used to. Now my daughter asks for it.",
+  "text76": "Lubna, Chattogram. Shampoo bar",
+  "text77": "Fair questions",
+  "text78": "Are refills hygienic?",
+  "text79": "Yes, if the bottle is clean and dry. We do not fill a bottle that is dirty, cracked or smells.",
+  "text80": "Which bottles can I return?",
+  "text81": "Any glass bottle bought from us that is clean, uncracked and has its cap.",
+  "text82": "How does the credit work?",
+  "text83": "You see an estimate at checkout. The shop checks the bottles and confirms the amount.",
+  "text84": "What does delivery cost?",
+  "text85": "The charge depends on your district and is shown at checkout before you send the order.",
+  "text86": "Can I return a product?",
+  "text87": "Unused goods can come back within 7 days. Opened liquids cannot.",
+  "text88": "How do you work out the score?",
+  "text89": "Five weighted rows: material, packaging, refill and reuse, transport and end of life. Every product page shows the sums.",
+  "text90": "Is the score a certificate?",
+  "text91": "No. It is our own estimate from what suppliers tell us. No outside body has checked it.",
+  "text92": "How do I pay?",
+  "text93": "Cash or mobile banking after the shop confirms. The website never takes payment.",
+  "text94": "Return empties, pay less for the next refill.",
+  "link10": {
+    "text": "Return bottles",
+    "href": "/checkout#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "A small market for refills and plastic-free goods. Every score comes with its reason.",
+  "text96": "Shop",
+  "link11": {
+    "text": "Refill liquids",
+    "href": "/?cat=refill#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Kitchen",
+    "href": "/?cat=kitchen#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Bags",
+    "href": "/?cat=bags#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Personal care",
+    "href": "/?cat=personal#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Bottles",
+    "href": "/?cat=bottles#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Compost",
+    "href": "/?cat=compost#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Stationery",
+    "href": "/?cat=stationery#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Home cleaning",
+    "href": "/?cat=cleaning#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text97": "Learn",
+  "link19": {
+    "text": "How we score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Impact calculator",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Refill guide",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Bottle return",
+    "href": "/policy#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Help",
+  "link24": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text99": "Contact",
+  "link28": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text100": "Cash",
+  "text101": "bKash",
+  "text102": "Nagad",
+  "text103": "Refill welcome",
+  "text104": "Shobuj Khata",
+  "link29": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Refill",
+    "href": "/#refill",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Impact",
+    "href": "/impact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Eco-score",
+    "href": "/policy#score",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Shop the market",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text105": "Your basket",
+  "text106": "Not sure which size? Ask us"
+}

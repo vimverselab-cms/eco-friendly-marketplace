@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#2F5D3A",
+    "primaryContrast": "#FFFCF5",
+    "background": "#F6F1E7",
+    "surface": "#FFFCF5",
+    "surfaceAlt": "#ECE5D6",
+    "text": "#1D2620",
+    "muted": "#5B6455",
+    "border": "#E2DAC9"
+  },
+  "fonts": {
+    "heading": "'Bricolage Grotesque', sans-serif",
+    "body": "'Inter', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

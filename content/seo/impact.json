@@ -1,0 +1,31 @@
+{
+  "title": "Impact calculator — Shobuj Khata",
+  "description": "See the plastic and CO₂e your basket avoids, as an estimate, and find swaps that score higher.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7263029/pexels-photo-7263029.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Impact calculator — Shobuj Khata",
+    "description": "See the plastic and CO₂e your basket avoids, as an estimate, and find swaps that score higher.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Impact calculator — Shobuj Khata",
+    "description": "See the plastic and CO₂e your basket avoids, as an estimate, and find swaps that score higher."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F1E7\">"
+  ]
+}

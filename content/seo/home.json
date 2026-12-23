@@ -1,0 +1,61 @@
+{
+  "title": "Shobuj Khata — eco-friendly goods with an honest score",
+  "description": "Refills, jute, bamboo and steel goods for homes in Bangladesh, each with an eco-score you can check. Order on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7263029/pexels-photo-7263029.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Shobuj Khata — eco-friendly goods with an honest score",
+    "description": "Refills, jute, bamboo and steel goods for homes in Bangladesh, each with an eco-score you can check. Order on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Store",
+        "name": "Shobuj Khata",
+        "description": "Refills, jute, bamboo and steel goods for homes in Bangladesh, each with an eco-score you can check. Order on WhatsApp.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "addressCountry": "BD"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Best swaps",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Jute bazar bag"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dishwash liquid refill"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Steel water bottle"
+          }
+        ]
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F1E7\">"
+  ]
+}

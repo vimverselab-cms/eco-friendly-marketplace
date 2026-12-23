@@ -1,0 +1,31 @@
+{
+  "title": "Checkout — Shobuj Khata",
+  "description": "Choose refills, return empty bottles for credit, pick a delivery time and send the order on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7263029/pexels-photo-7263029.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Checkout — Shobuj Khata",
+    "description": "Choose refills, return empty bottles for credit, pick a delivery time and send the order on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Checkout — Shobuj Khata",
+    "description": "Choose refills, return empty bottles for credit, pick a delivery time and send the order on WhatsApp."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F1E7\">"
+  ]
+}
