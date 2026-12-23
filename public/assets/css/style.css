@@ -73,7 +73,7 @@ select.input{appearance:none;padding-right:40px;background-image:linear-gradient
 @media (max-width:767.98px){.head-tools .btn{display:none}.grid-2{grid-template-columns:1fr}.policy{grid-template-columns:1fr;gap:28px}.policy [role="tablist"]{position:static;display:flex;overflow-x:auto;padding-bottom:6px}.policy [role="tab"]{white-space:nowrap;flex:none}
 .action-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;position:fixed;z-index:55;inset:auto 0 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--border)}.has-bar{padding-bottom:78px}.has-bar .wa-bubble{bottom:92px}.has-bar .to-top{bottom:162px}}
 @media (max-width:639.98px){.logo{font-size:1.05rem}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.marquee>div{width:auto;flex-wrap:wrap}.marquee [aria-hidden="true"]{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.marquee>div{width:auto;flex-wrap:wrap}.marquee>div>div{flex-wrap:wrap}.marquee div[aria-hidden="true"]{display:none!important}}
 @media print{.site-head,.site-foot,.wa-bubble,.to-top,.action-bar,#toasts,.btn-row{display:none!important}.wait{opacity:1;transform:none}body{background:#fff;color:#000}}
 
 /* ---------- Market Ledger ---------- */
